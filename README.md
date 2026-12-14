@@ -2,7 +2,7 @@
 
 ## Upstream URL
 
-https://github.com/apple-oss-distributions/BerkeleyDB/tree/BerkeleyDB-24
+https://github.com/apple-oss-distributions/BerkeleyDB/tree/BerkeleyDB-29
 
 ## Updating Source
 
