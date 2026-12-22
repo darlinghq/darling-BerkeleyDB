@@ -1,5 +1,10 @@
 project(darling-BerkeleyDB)
 
+if(CMAKE_C_COMPILER_ID STREQUAL "Clang" AND NOT CMAKE_C_COMPILER_VERSION VERSION_LESS "15")
+	# K&R definitions in this vendored pre-ANSI code are valid in the C dialect it is built with
+	add_compile_options(-Wno-deprecated-non-prototype)
+endif()
+
 include_directories(
 	${CMAKE_CURRENT_SOURCE_DIR}/db
 	${CMAKE_CURRENT_SOURCE_DIR}/db/build_unix
